@@ -1,0 +1,22 @@
+{
+  "name": "jdd",
+  "version": "1.0.0",
+  "description": "JDD (Jandro-Driven Development) — Spec-driven development workflow for Claude Code. Plan, spec, design, implement, verify, and archive changes with structured phases. Zero third-party dependencies.",
+  "author": {
+    "name": "Jandro",
+    "url": "https://github.com/jandro"
+  },
+  "homepage": "https://github.com/jandro/jdd",
+  "repository": "https://github.com/jandro/jdd",
+  "license": "MIT",
+  "keywords": [
+    "spec-driven-development",
+    "planning",
+    "architecture",
+    "workflow",
+    "specs",
+    "design",
+    "tasks",
+    "verification"
+  ]
+}

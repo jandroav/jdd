@@ -1,0 +1,18 @@
+{
+  "name": "jdd",
+  "description": "JDD plugin marketplace",
+  "owner": {
+    "name": "Jandro"
+  },
+  "plugins": [
+    {
+      "name": "jdd",
+      "description": "Spec-driven development workflow for Claude Code. Plan, spec, design, implement, verify, and archive changes. Zero dependencies.",
+      "version": "1.0.0",
+      "source": {
+        "type": "relative",
+        "path": "./"
+      }
+    }
+  ]
+}

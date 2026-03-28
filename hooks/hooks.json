@@ -1,0 +1,29 @@
+{
+  "description": "JDD lifecycle hooks — injects orchestrator protocol on session start and handles compaction recovery",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/session-start.sh",
+            "timeout": 5,
+            "statusMessage": "Loading JDD..."
+          }
+        ]
+      },
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/post-compaction.sh",
+            "timeout": 5,
+            "statusMessage": "Recovering JDD state..."
+          }
+        ]
+      }
+    ]
+  }
+}
