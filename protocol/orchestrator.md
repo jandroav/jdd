@@ -26,11 +26,11 @@ JDD is the structured planning layer for substantial changes. All artifacts are 
 ### Commands
 
 Skills (appear in autocomplete):
-- `/jdd:jdd-init` → initialize JDD context; detects stack, bootstraps `jdd/` directory
-- `/jdd:jdd-explore <topic>` → investigate an idea; reads codebase, compares approaches
-- `/jdd:jdd-apply [change]` → implement tasks in batches; checks off items as it goes
-- `/jdd:jdd-verify [change]` → validate implementation against specs; reports CRITICAL / WARNING / SUGGESTION
-- `/jdd:jdd-archive [change]` → close a change and archive it
+- `/jdd:init` → initialize JDD context; detects stack, bootstraps `jdd/` directory
+- `/jdd:explore <topic>` → investigate an idea; reads codebase, compares approaches
+- `/jdd:apply [change]` → implement tasks in batches; checks off items as it goes
+- `/jdd:verify [change]` → validate implementation against specs; reports CRITICAL / WARNING / SUGGESTION
+- `/jdd:archive [change]` → close a change and archive it
 
 Meta-commands (type directly — orchestrator handles them, won't appear in autocomplete):
 - `/jdd-new <change>` → start a new change by delegating exploration + proposal to sub-agents

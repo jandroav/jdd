@@ -1,5 +1,5 @@
 ---
-name: jdd-verify
+name: verify
 description: >
   Validate that implementation matches specs, design, and tasks.
   Trigger: When the orchestrator launches you to verify a completed (or partially completed) change.

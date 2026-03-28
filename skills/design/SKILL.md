@@ -1,5 +1,5 @@
 ---
-name: jdd-design
+name: design
 description: >
   Create technical design document with architecture decisions and approach.
   Trigger: When the orchestrator launches you to write or update the technical design for a change.

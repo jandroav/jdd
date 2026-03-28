@@ -1,5 +1,5 @@
 ---
-name: jdd-spec
+name: spec
 description: >
   Write specifications with requirements and scenarios (delta specs for changes).
   Trigger: When the orchestrator launches you to write or update specs for a change.

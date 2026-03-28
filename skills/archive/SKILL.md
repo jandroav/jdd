@@ -1,5 +1,5 @@
 ---
-name: jdd-archive
+name: archive
 description: >
   Sync delta specs to main specs and archive a completed change.
   Trigger: When the orchestrator launches you to archive a change after implementation and verification.

@@ -173,7 +173,7 @@ And the JDD skills will appear in autocomplete when you type `/jdd:`.
 ### 1. Initialize JDD in your project
 
 ```
-/jdd:jdd-init
+/jdd:init
 ```
 
 This detects your tech stack and creates the `jdd/` directory with a config file.
@@ -197,19 +197,19 @@ Runs proposal → specs → design → tasks in sequence.
 ### 4. Implement
 
 ```
-/jdd:jdd-apply add-user-auth
+/jdd:apply add-user-auth
 ```
 
 ### 5. Verify
 
 ```
-/jdd:jdd-verify add-user-auth
+/jdd:verify add-user-auth
 ```
 
 ### 6. Archive when done
 
 ```
-/jdd:jdd-archive add-user-auth
+/jdd:archive add-user-auth
 ```
 
 ---
@@ -233,15 +233,15 @@ proposal ──→ specs ──→ tasks ──→ apply ──→ verify ──
 
 | # | Phase | Skill | What It Does | Size Budget |
 |---|-------|-------|-------------|-------------|
-| 0 | **Init** | `jdd-init` | Detects stack, creates `jdd/` directory, builds skill registry | — |
-| 1 | **Explore** | `jdd-explore` | Investigates codebase, compares approaches, identifies risks | — |
-| 2 | **Propose** | `jdd-propose` | Creates proposal with intent, scope, risks, and rollback plan | 400 words |
-| 3 | **Spec** | `jdd-spec` | Writes delta specs with Given/When/Then scenarios (RFC 2119) | 650 words |
-| 4 | **Design** | `jdd-design` | Technical design with architecture decisions and rationale | 800 words |
-| 5 | **Tasks** | `jdd-tasks` | Breaks down into phased, actionable checklist | 530 words |
-| 6 | **Apply** | `jdd-apply` | Implements tasks following specs and design (optional TDD) | — |
-| 7 | **Verify** | `jdd-verify` | Quality gate: runs tests, builds, creates compliance matrix | — |
-| 8 | **Archive** | `jdd-archive` | Merges delta specs into main specs, moves to audit trail | — |
+| 0 | **Init** | `/jdd:init` | Detects stack, creates `jdd/` directory, builds skill registry | — |
+| 1 | **Explore** | `/jdd:explore` | Investigates codebase, compares approaches, identifies risks | — |
+| 2 | **Propose** | `/jdd:propose` | Creates proposal with intent, scope, risks, and rollback plan | 400 words |
+| 3 | **Spec** | `/jdd:spec` | Writes delta specs with Given/When/Then scenarios (RFC 2119) | 650 words |
+| 4 | **Design** | `/jdd:design` | Technical design with architecture decisions and rationale | 800 words |
+| 5 | **Tasks** | `/jdd:tasks` | Breaks down into phased, actionable checklist | 530 words |
+| 6 | **Apply** | `/jdd:apply` | Implements tasks following specs and design (optional TDD) | — |
+| 7 | **Verify** | `/jdd:verify` | Quality gate: runs tests, builds, creates compliance matrix | — |
+| 8 | **Archive** | `/jdd:archive` | Merges delta specs into main specs, moves to audit trail | — |
 
 ---
 
@@ -260,15 +260,15 @@ jdd/                              # Plugin root
 │   │   ├── jdd-filesystem-convention.md
 │   │   ├── jdd-phase-common.md
 │   │   └── jdd-persistence-contract.md
-│   ├── jdd-init/SKILL.md
-│   ├── jdd-explore/SKILL.md
-│   ├── jdd-propose/SKILL.md
-│   ├── jdd-spec/SKILL.md
-│   ├── jdd-design/SKILL.md
-│   ├── jdd-tasks/SKILL.md
-│   ├── jdd-apply/SKILL.md
-│   ├── jdd-verify/SKILL.md
-│   └── jdd-archive/SKILL.md
+│   ├── init/SKILL.md
+│   ├── explore/SKILL.md
+│   ├── propose/SKILL.md
+│   ├── spec/SKILL.md
+│   ├── design/SKILL.md
+│   ├── tasks/SKILL.md
+│   ├── apply/SKILL.md
+│   ├── verify/SKILL.md
+│   └── archive/SKILL.md
 ├── hooks/
 │   └── hooks.json                # SessionStart + PostCompaction hooks
 ├── scripts/
@@ -312,11 +312,11 @@ These appear when you type `/jdd:` in Claude Code:
 
 | Command | Description |
 |---------|-------------|
-| `/jdd:jdd-init` | Initialize JDD in the current project |
-| `/jdd:jdd-explore <topic>` | Investigate an idea or feature |
-| `/jdd:jdd-apply [change]` | Implement tasks from a change |
-| `/jdd:jdd-verify [change]` | Validate implementation against specs |
-| `/jdd:jdd-archive [change]` | Close a change and archive it |
+| `/jdd:init` | Initialize JDD in the current project |
+| `/jdd:explore <topic>` | Investigate an idea or feature |
+| `/jdd:apply [change]` | Implement tasks from a change |
+| `/jdd:verify [change]` | Validate implementation against specs |
+| `/jdd:archive [change]` | Close a change and archive it |
 
 ### Meta-Commands
 
@@ -483,7 +483,7 @@ cd jdd
 claude --plugin-dir .
 
 # In Claude Code, verify skills load
-/jdd:jdd-init
+/jdd:init
 
 # Reload after changes
 /reload-plugins

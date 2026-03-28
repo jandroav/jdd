@@ -1,5 +1,5 @@
 ---
-name: jdd-init
+name: init
 description: >
   Initialize JDD (Jandro-Driven Development) context in any project. Detects stack, conventions, and bootstraps the filesystem persistence.
   Trigger: When user wants to initialize JDD in a project, or says "jdd init", "iniciar jdd".
