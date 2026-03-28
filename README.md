@@ -103,7 +103,7 @@ Each phase is executed by a dedicated sub-agent with the right model for the job
 **Step 1:** Add the JDD marketplace to Claude Code:
 
 ```
-/plugin marketplace add jandro/jdd
+/plugin marketplace add jandroav/jdd
 ```
 
 **Step 2:** Install the plugin globally:
@@ -135,7 +135,7 @@ Use `/reload-plugins` to pick up changes without restarting.
 Clone the repo and point Claude Code to it:
 
 ```bash
-git clone https://github.com/jandro/jdd.git ~/.claude/plugins/jdd
+git clone https://github.com/jandroav/jdd.git ~/.claude/plugins/jdd
 ```
 
 Then add to `~/.claude/settings.json`:
@@ -148,7 +148,7 @@ Then add to `~/.claude/settings.json`:
   "extraKnownMarketplaces": {
     "jdd": {
       "source": {
-        "repo": "jandro/jdd",
+        "repo": "jandroav/jdd",
         "source": "github"
       }
     }
@@ -476,7 +476,7 @@ Contributions are welcome! Here's how:
 
 ```bash
 # Clone
-git clone https://github.com/jandro/jdd.git
+git clone https://github.com/jandroav/jdd.git
 cd jdd
 
 # Test locally
